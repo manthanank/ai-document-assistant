@@ -97,7 +97,7 @@ export async function POST(request: Request) {
       tokensUsed,
       timestamp: new Date().toISOString(),
     });
-  } catch (error) {
+  } catch {
     return NextResponse.json(
       { error: "Failed to generate document response" },
       { status: 500 }

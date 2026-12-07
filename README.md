@@ -4,6 +4,8 @@
 
 Part of the **10-Project Full-Stack Suite** by [Manthan Ank](https://github.com/manthanank).
 
+**Live Demo:** [https://ai-document-assistant-app-a1nx.netlify.app](https://ai-document-assistant-app-a1nx.netlify.app)
+
 ---
 
 ## 🚀 Key Features & Capabilities
@@ -16,7 +18,6 @@ Part of the **10-Project Full-Stack Suite** by [Manthan Ank](https://github.com/
 - **pgvector HNSW Architecture**: Production SQL schema (`db/schema.sql`) with 1536-dimensional embeddings and logarithmic HNSW graph search.
 - **Token Allowance & Usage Quotas**: Real-time token usage meter tracking monthly consumption, remaining budget, and queries count.
 - **Zero-Config Offline Mode**: Preloaded with 3 technical whitepapers (Next.js 15, Webhook Security, pgvector Benchmarks) for immediate testing.
-- **Observability**: Built-in `@vercel/analytics` and `@vercel/speed-insights`.
 
 ---
 
@@ -26,7 +27,7 @@ Part of the **10-Project Full-Stack Suite** by [Manthan Ank](https://github.com/
 - **Language**: TypeScript (Strict Mode)
 - **Styling**: Tailwind CSS, PostCSS, Lucide Icons, Framer Motion
 - **Vector DB**: PostgreSQL (`pgvector` with HNSW index)
-- **Deployment**: Vercel
+- **Deployment**: Netlify (`@netlify/plugin-nextjs`)
 
 ---
 
@@ -34,7 +35,7 @@ Part of the **10-Project Full-Stack Suite** by [Manthan Ank](https://github.com/
 
 1. Navigate to the project directory:
    ```bash
-   cd c:\Users\manth\projects\ai-document-assistant
+   cd ai-document-assistant
    ```
 
 2. Install dependencies:

@@ -4,8 +4,8 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Navbar } from "@/components/Navbar";
 import { 
-  Database, Key, Download, RefreshCw, CheckCircle2, 
-  Sliders, Shield, Cpu, Code2 
+  Database, Key, Download, CheckCircle2, 
+  Sliders 
 } from "lucide-react";
 
 export default function SettingsPage() {

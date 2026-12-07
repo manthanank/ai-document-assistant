@@ -5,8 +5,8 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { 
   FileText, Sparkles, Database, Search, ArrowRight, 
-  CheckCircle2, ChevronRight, Layers, ShieldCheck, Zap, 
-  HelpCircle, Code2, ExternalLink, Cpu, Sliders 
+  CheckCircle2, ChevronRight, Layers, Zap, 
+  Code2, ExternalLink 
 } from "lucide-react";
 
 export default function DocumentAssistantLandingPage() {
@@ -206,7 +206,7 @@ export default function DocumentAssistantLandingPage() {
               {/* Question */}
               <div className="space-y-1">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">User Query</span>
-                <p className="text-base sm:text-lg font-bold text-white">"{currentDemo.q}"</p>
+                <p className="text-base sm:text-lg font-bold text-white">&quot;{currentDemo.q}&quot;</p>
               </div>
 
               {/* Retrieved Chunk with Similarity Score */}
@@ -222,7 +222,7 @@ export default function DocumentAssistantLandingPage() {
                 </div>
 
                 <p className="text-xs text-slate-300 leading-relaxed italic bg-slate-900/60 p-3 rounded-xl border border-slate-800/80">
-                  "{currentDemo.topChunk.text}"
+                  &quot;{currentDemo.topChunk.text}&quot;
                 </p>
               </div>
 

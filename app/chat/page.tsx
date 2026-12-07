@@ -14,7 +14,7 @@ import { ChatInterface } from "@/components/ChatInterface";
 import { DocumentUploadModal } from "@/components/DocumentUploadModal";
 import { ChunkInspectorModal } from "@/components/ChunkInspectorModal";
 import { CitationDetailModal } from "@/components/CitationDetailModal";
-import { Database, Sparkles, ShieldCheck } from "lucide-react";
+import { Database } from "lucide-react";
 
 export default function DocumentAssistantChatPage() {
   const [documents, setDocuments] = useState<DocumentItem[]>(INITIAL_DOCUMENTS);
@@ -38,7 +38,7 @@ export default function DocumentAssistantChatPage() {
 
       const storedQuota = localStorage.getItem("documind_quota");
       if (storedQuota) setQuota(JSON.parse(storedQuota));
-    } catch (e) {
+    } catch {
       // Fallback silently to mock state
     }
   }, []);
@@ -47,21 +47,21 @@ export default function DocumentAssistantChatPage() {
     setDocuments(newDocs);
     try {
       localStorage.setItem("documind_documents", JSON.stringify(newDocs));
-    } catch (e) {}
+    } catch {}
   };
 
   const saveMessages = (newMsgs: ChatMessage[]) => {
     setMessages(newMsgs);
     try {
       localStorage.setItem("documind_messages", JSON.stringify(newMsgs));
-    } catch (e) {}
+    } catch {}
   };
 
   const saveQuota = (newQuota: UsageQuota) => {
     setQuota(newQuota);
     try {
       localStorage.setItem("documind_quota", JSON.stringify(newQuota));
-    } catch (e) {}
+    } catch {}
   };
 
   // Handlers
@@ -116,7 +116,7 @@ export default function DocumentAssistantChatPage() {
         queriesCount: quota.queriesCount + 1,
       };
       saveQuota(updatedQuota);
-    } catch (err) {
+    } catch {
       const errorMsg: ChatMessage = {
         id: `err-${Date.now()}`,
         role: "assistant",

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { DocumentItem } from "@/lib/types";
-import { X, Layers, FileText, Bookmark } from "lucide-react";
+import { X, Bookmark } from "lucide-react";
 
 interface ChunkInspectorModalProps {
   document: DocumentItem | null;

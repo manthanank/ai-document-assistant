@@ -2,7 +2,7 @@
 
 import React from "react";
 import { DocumentItem } from "@/lib/types";
-import { FileText, Layers, Trash2, Eye, Plus, Sparkles } from "lucide-react";
+import { FileText, Layers, Trash2, Eye, Plus } from "lucide-react";
 
 interface DocumentListProps {
   documents: DocumentItem[];

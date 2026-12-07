@@ -7,7 +7,6 @@ import { useAuth } from "@/context/AuthContext";
 import {
   FileText,
   Upload,
-  Sparkles,
   Database,
   Menu,
   X,
@@ -18,11 +17,9 @@ import {
   BarChart2,
   Settings,
   ExternalLink,
-  User,
   LogOut,
   LogIn,
   Repeat,
-  Shield,
 } from "lucide-react";
 import { UsageQuota } from "@/lib/types";
 

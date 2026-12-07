@@ -2,7 +2,7 @@
 
 import React from "react";
 import { Citation } from "@/lib/types";
-import { X, Bookmark, FileText, CheckCircle2 } from "lucide-react";
+import { X, Bookmark } from "lucide-react";
 
 interface CitationDetailModalProps {
   citation: Citation | null;
@@ -63,7 +63,7 @@ export function CitationDetailModal({
         <div>
           <h4 className="text-xs font-semibold text-slate-300 mb-1">Extracted Source Text:</h4>
           <blockquote className="p-3.5 rounded-xl border border-slate-800/80 bg-slate-900/30 text-xs text-slate-200 leading-relaxed italic font-serif">
-            "{citation.snippet}"
+            &quot;{citation.snippet}&quot;
           </blockquote>
         </div>
 

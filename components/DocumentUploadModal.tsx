@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { DocumentItem, DocumentChunk } from "@/lib/types";
 import { estimateTokens } from "@/lib/rag-engine";
-import { X, Upload, FileText, CheckCircle2, Sparkles } from "lucide-react";
+import { X, Upload, Sparkles } from "lucide-react";
 
 interface DocumentUploadModalProps {
   isOpen: boolean;

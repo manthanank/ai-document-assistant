@@ -2,7 +2,7 @@
 
 import React from "react";
 import { UsageQuota } from "@/lib/types";
-import { Zap, Cpu, Activity, Clock } from "lucide-react";
+import { Zap, Cpu, Activity } from "lucide-react";
 
 interface TokenQuotaMeterProps {
   quota: UsageQuota;

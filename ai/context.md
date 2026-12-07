@@ -11,7 +11,7 @@ This document provides system context, vector indexing models, and architectural
 - **Language**: Strict TypeScript
 - **Vector Database**: PostgreSQL with `pgvector` extension and HNSW approximate nearest neighbor index
 - **Chunking Pipeline**: Recursive overlap chunking (default 500 characters, ~120 tokens)
-- **Observability**: `@vercel/analytics` and `@vercel/speed-insights`
+- **Deployment**: Hosted on Netlify via `@netlify/plugin-nextjs`
 - **Styling**: Tailwind CSS (dark mode theme) with Framer Motion animations
 
 ---

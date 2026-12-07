@@ -238,7 +238,7 @@ export async function POST(request: Request) {
       message: "Document ingested and vectorized",
       document: newDoc,
     });
-  } catch (error) {
+  } catch {
     return NextResponse.json({ error: "Ingestion failed" }, { status: 500 });
   }
 }

@@ -7,10 +7,7 @@ import {
   AreaChart, Area, BarChart, Bar, XAxis, YAxis, 
   Tooltip, ResponsiveContainer, Cell 
 } from "recharts";
-import { 
-  BarChart2, Zap, Clock, ShieldCheck, ArrowUpRight, 
-  Database, Cpu, CheckCircle2 
-} from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export default function AnalyticsPage() {
   const [isMounted, setIsMounted] = useState(false);

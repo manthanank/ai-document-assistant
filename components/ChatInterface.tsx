@@ -6,9 +6,7 @@ import {
   Send,
   Bot,
   User,
-  Sparkles,
   Bookmark,
-  ExternalLink,
   Loader2,
   Cpu,
 } from "lucide-react";
@@ -23,7 +21,6 @@ interface ChatInterfaceProps {
 
 export function ChatInterface({
   messages,
-  documents,
   onSendMessage,
   isLoading,
   onSelectCitation,

@@ -8,8 +8,8 @@ import { DocumentItem } from "@/lib/types";
 import { DocumentUploadModal } from "@/components/DocumentUploadModal";
 import { ChunkInspectorModal } from "@/components/ChunkInspectorModal";
 import { 
-  FolderArchive, Search, Plus, FileText, Trash2, 
-  Layers, CheckCircle2, Database, Sparkles, HardDrive 
+  Search, Plus, FileText, Trash2, 
+  Layers 
 } from "lucide-react";
 
 export default function DocumentVaultPage() {
@@ -31,7 +31,7 @@ export default function DocumentVaultPage() {
             setDocuments(data.documents);
             localStorage.setItem("documind_documents", JSON.stringify(data.documents));
           }
-        } catch (e) {
+        } catch {
           if (data.documents) setDocuments(data.documents);
         }
       })
@@ -39,7 +39,7 @@ export default function DocumentVaultPage() {
         try {
           const stored = localStorage.getItem("documind_documents");
           if (stored) setDocuments(JSON.parse(stored));
-        } catch (e) {}
+        } catch {}
       });
   }, []);
 
@@ -47,7 +47,7 @@ export default function DocumentVaultPage() {
     setDocuments(docs);
     try {
       localStorage.setItem("documind_documents", JSON.stringify(docs));
-    } catch (e) {}
+    } catch {}
   };
 
   const filteredDocs = documents.filter((d) => 
