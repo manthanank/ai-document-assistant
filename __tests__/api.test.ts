@@ -3,8 +3,7 @@ import { GET as getDocuments } from "../app/api/documents/route";
 
 describe("AI Document Assistant API Routes", () => {
   it("GET /api/documents returns indexed documents", async () => {
-    const req = new Request("http://localhost:3000/api/documents");
-    const res = await getDocuments(req);
+    const res = await getDocuments();
     expect(res.status).toBe(200);
 
     const data = await res.json();
