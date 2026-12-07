@@ -11,7 +11,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://ai-document-assistant-lyart.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://ai-document-assistant-app-a1nx.netlify.app"),
   title: "DocuMind AI — Document Assistant & RAG Semantic Search",
   description:
     "AI-powered document intelligence engine with PDF chunking, pgvector HNSW indexing, conversational chat, streamed responses, and token budget limits.",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://ai-document-assistant-lyart.vercel.app",
+    url: "https://ai-document-assistant-app-a1nx.netlify.app",
     siteName: "DocuMind AI",
     title: "DocuMind AI — Document Assistant & RAG Semantic Search",
     description: "Upload PDFs, vector embeddings, semantic search, streaming chat & source citations.",
